@@ -1,5 +1,6 @@
 from crewai import Agent,LLM
-
+from tools import  search_engine_tool, web_scraping_tool
+from models import  SuggestedSearchQueries, AllSearchResults, AllExtractedProducts
 
 def create_agents(llm_model="gpt-4o", temperature=0):
 
